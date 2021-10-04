@@ -27,8 +27,28 @@ Infos from: [https://onewheel.com/pages/onewheel-pint-vs-onewheel-xr](https://on
 
 # DIYonewheel / floatwheel
 
+DIYonewheel or later floatwheel was a community project dedicated to sell diy-onewheel-kits. Today they are not in business anymore, but the parts that were being sold are still online. The tutorial video gives also insight in what other parts are maybe required.
+
 [https://floatwheel.com/](https://floatwheel.com/)
 
 [https://electric-skateboard.builders/t/legit-diy-onewheel-xr-guide/108710/8](https://electric-skateboard.builders/t/legit-diy-onewheel-xr-guide/108710/8)
 
+[https://forum.esk8.news/t/new-diy-onewheel-kit/43359/40](https://forum.esk8.news/t/new-diy-onewheel-kit/43359/40)
+
 [![Floatwheel video](https://img.youtube.com/vi/kYdCT2ZLhbU/0.jpg)](https://www.youtube.com/watch?v=kYdCT2ZLhbU)
+
+| Part name     | Desciption    | Link          |
+| ------------- | ------------- | ------------- |
+| Float Hub motor    | 1200 W, roughly same measurements as onewheel  | [https://floatwheel.com/products/float-hub-motor-1200w?variant=37190746996889](https://floatwheel.com/products/float-hub-motor-1200w?variant=37190746996889)  |
+| BalancePro Gold  | Motor controller based on [vesc6.6+](https://trampaboards.com/1-x-vesc-6-mkv--p-27529.html) 60V 120A, built-in 9-axis gyroscope mpu9250, bluetooth module | [https://floatwheel.com/collections/electronics/products/balance-pro-6-6-motor-controller-esc-based-on-vesc6-6-60v150a?variant=37148123693209](https://floatwheel.com/collections/electronics/products/balance-pro-6-6-motor-controller-esc-based-on-vesc6-6-60v150a?variant=37148123693209)  |
+| Battery Pack | 50.4V 5Ah 222Wh Tesla 2170 cells, under voltage protection, overcharge protection, thermal runaway protection | https://floatwheel.com/products/12s1p-samsung-48g-battery-pack |
+| Footpad sensor | simple sensor that detects if a foot is placed on the board. | [https://fungineers.tech/products/stompies-footpad-sensors-for-your-funwheel](https://fungineers.tech/products/stompies-footpad-sensors-for-your-funwheel) |
+
+
+# Possible Parts for ice-wheel
+
+## Hub Motor Wheel
+
+| Name          | Comment          | Link            |
+| ------------- | ------------- | ------------- |
+| Desciption    | small, light, nimbel  | fast, far, epic  |
