@@ -16,6 +16,7 @@
 | Sensors | Solid State Mems 6-DOF | Solid State Mems 6-DOF |
 | Weight | 10.4 kg | 12.1 kg |
 
+
 |               | pint          | XR            |
 | ------------- | ------------- | ------------- |
 | Tire Design    | ![pint wheel](https://user-images.githubusercontent.com/91801048/135875632-382ddeb5-f79f-4c44-a4af-98db9462bc92.PNG)  | ![xr wheel](https://user-images.githubusercontent.com/91801048/135875625-941b06b9-f4ce-49eb-8c9b-c01819db9b3d.PNG) |
@@ -24,3 +25,10 @@
 Infos from: [https://onewheel.com/pages/onewheel-pint-vs-onewheel-xr](https://onewheel.com/pages/onewheel-pint-vs-onewheel-xr)
 
 
+# DIYonewheel / floatwheel
+
+[https://floatwheel.com/](https://floatwheel.com/)
+
+[https://electric-skateboard.builders/t/legit-diy-onewheel-xr-guide/108710/8](https://electric-skateboard.builders/t/legit-diy-onewheel-xr-guide/108710/8)
+
+[![Floatwheel video](https://img.youtube.com/vi/kYdCT2ZLhbU/0.jpg)](https://www.youtube.com/watch?v=kYdCT2ZLhbU)
