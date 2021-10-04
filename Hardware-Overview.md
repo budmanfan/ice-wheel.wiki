@@ -49,6 +49,10 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 
 ## Hub Motor Wheel
 
-| Name          | Comment          | Link            |
+| Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
-| Desciption    | small, light, nimbel  | fast, far, epic  |
+| [Link](https://www.aliexpress.com/item/33009640417.html?spm=a2g0o.productlist.0.0.53a71be6ffM7t3&algo_pvid=52f37900-bc67-4732-804a-e7bbaf744c84&algo_exp_id=52f37900-bc67-4732-804a-e7bbaf744c84-12&pdp_ext_f=%7B%22sku_id%22%3A%2267100373863%22%7D) | Voltage: 48V <br/> Power: 800W <br/> Diameter: 25.4cm <br/> Width: 13.4cm <br/> Speed: 32-42km/h | best looking hub motor on aliexpress, the width is a little smaller than the onewheel tires, but this could be changed with another, wider [tire](https://www.aliexpress.com/item/1005001810543583.html?spm=a2g0o.productlist.0.0.f10a51faThPjh3&algo_pvid=634a0d04-743a-44d6-a9f7-e9ef9bf5b735&algo_exp_id=634a0d04-743a-44d6-a9f7-e9ef9bf5b735-0&pdp_ext_f=%7B%22sku_id%22%3A%2212000022462600331%22%7D) .|
+| [Link](https://www.aliexpress.com/item/1005001273995398.html?spm=a2g0o.store_pc_groupList.8148356.2.3ac67214ezYkFv)| Voltage: 48V <br/> Power: 700W <br/> Diameter: 25.4cm <br/> Width: 15.0cm <br/> Speed: 28km/h | Another good looking hub motor from a bigger store with good reviews |
+| [Link](https://www.aliexpress.com/item/1005001387294208.html?spm=a2g0o.detail.1000014.48.fb4f5e1eBRb3XZ&gps-id=pcDetailBottomMoreOtherSeller&scm=1007.33416.213724.0&scm_id=1007.33416.213724.0&scm-url=1007.33416.213724.0&pvid=bd685122-7904-4d3b-ae48-005ab1015c30&_t=gps-id:pcDetailBottomMoreOtherSeller,scm-url:1007.33416.213724.0,pvid:bd685122-7904-4d3b-ae48-005ab1015c30,tpp_buckets:668%232846%238112%231997&&pdp_ext_f=%7B%22sceneId%22:%2223416%22,%22sku_id%22:%2212000015897169484%22%7D) | Voltage: 60-84V <br/> Power: 1500W <br/> Diameter: 30.5cm <br/> Width: 22.1cm <br/> Speed: 30-50km/h | Bigger, faster and quite stronger hub motor. Could be fun. |
+
+## Controller
