@@ -42,7 +42,6 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | Float Hub motor    | 1200 W, roughly same measurements as onewheel  | [https://floatwheel.com/products/float-hub-motor-1200w?variant=37190746996889](https://floatwheel.com/products/float-hub-motor-1200w?variant=37190746996889)  |
 | BalancePro Gold  | Motor controller based on [vesc6.6+](https://trampaboards.com/1-x-vesc-6-mkv--p-27529.html) 60V 120A, built-in 9-axis gyroscope mpu9250, bluetooth module | [https://floatwheel.com/collections/electronics/products/balance-pro-6-6-motor-controller-esc-based-on-vesc6-6-60v150a?variant=37148123693209](https://floatwheel.com/collections/electronics/products/balance-pro-6-6-motor-controller-esc-based-on-vesc6-6-60v150a?variant=37148123693209)  |
 | Battery Pack | 50.4V 5Ah 222Wh Tesla 2170 cells, under voltage protection, overcharge protection, thermal runaway protection | https://floatwheel.com/products/12s1p-samsung-48g-battery-pack |
-| Footpad sensor | simple sensor that detects if a foot is placed on the board. | [https://fungineers.tech/products/stompies-footpad-sensors-for-your-funwheel](https://fungineers.tech/products/stompies-footpad-sensors-for-your-funwheel) |
 
 
 # Possible Parts for ice-wheel
@@ -52,7 +51,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
 | [![wheel1](https://user-images.githubusercontent.com/91801048/135905848-3966f405-29ac-4724-b278-cbff7b7d12d9.PNG)](https://www.aliexpress.com/item/33009640417.html?spm=a2g0o.productlist.0.0.53a71be6ffM7t3&algo_pvid=52f37900-bc67-4732-804a-e7bbaf744c84&algo_exp_id=52f37900-bc67-4732-804a-e7bbaf744c84-12&pdp_ext_f=%7B%22sku_id%22%3A%2267100373863%22%7D) | Voltage: 48V <br/> Power: 800W <br/> Diameter: 25.4cm <br/> Width: 13.4cm <br/> Speed: 32-42km/h | best looking hub motor on aliexpress, the width is a little smaller than the onewheel tires, but this could be changed with another, wider [tire](https://www.aliexpress.com/item/1005001810543583.html?spm=a2g0o.productlist.0.0.f10a51faThPjh3&algo_pvid=634a0d04-743a-44d6-a9f7-e9ef9bf5b735&algo_exp_id=634a0d04-743a-44d6-a9f7-e9ef9bf5b735-0&pdp_ext_f=%7B%22sku_id%22%3A%2212000022462600331%22%7D) .|
-| [![wheel2](https://user-images.githubusercontent.com/91801048/135906163-afc05165-f478-41a7-b88c-1d630582bbe6.PNG)](https://www.aliexpress.com/item/33009640417.html?spm=a2g0o.productlist.0.0.53a71be6ffM7t3&algo_pvid=52f37900-bc67-4732-804a-e7bbaf744c84&algo_exp_id=52f37900-bc67-4732-804a-e7bbaf744c84-12&pdp_ext_f=%7B%22sku_id%22%3A%2267100373863%22%7D)| Voltage: 48V <br/> Power: 700W <br/> Diameter: 25.4cm <br/> Width: 15.0cm <br/> Speed: 28km/h | Another good looking hub motor from a bigger store with good reviews |
+| [![wheel2](https://user-images.githubusercontent.com/91801048/135906163-afc05165-f478-41a7-b88c-1d630582bbe6.PNG)](https://www.aliexpress.com/item/1005001273995398.html?spm=a2g0o.store_pc_groupList.8148356.1.64cc7214oWAcor)| Voltage: 48V <br/> Power: 700W <br/> Diameter: 25.4cm <br/> Width: 15.0cm <br/> Speed: 28km/h | Another good looking hub motor from a bigger store with good reviews |
 | [![wheel3](https://user-images.githubusercontent.com/91801048/135906364-c7a9da6e-c9b0-44b0-a431-abc02b401b63.PNG)](https://www.aliexpress.com/item/1005001387294208.html?spm=a2g0o.detail.1000014.48.fb4f5e1eBRb3XZ&gps-id=pcDetailBottomMoreOtherSeller&scm=1007.33416.213724.0&scm_id=1007.33416.213724.0&scm-url=1007.33416.213724.0&pvid=bd685122-7904-4d3b-ae48-005ab1015c30&_t=gps-id:pcDetailBottomMoreOtherSeller,scm-url:1007.33416.213724.0,pvid:bd685122-7904-4d3b-ae48-005ab1015c30,tpp_buckets:668%232846%238112%231997&&pdp_ext_f=%7B%22sceneId%22:%2223416%22,%22sku_id%22:%2212000015897169484%22%7D) | Voltage: 60-84V <br/> Power: 1500W <br/> Diameter: 30.5cm <br/> Width: 22.1cm <br/> Speed: 30-50km/h | Bigger, faster and quite stronger hub motor. Could be fun. |
 
 ## Controller
@@ -63,4 +62,53 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | [![controller2](https://user-images.githubusercontent.com/91801048/135915597-1609eaf6-74df-4b52-bafc-0fb6f6d8c270.PNG)](https://www.aliexpress.com/item/32775473330.html?spm=a2g0o.store_pc_groupList.8148356.34.262423d8hOMJ1E) | Voltage: 48-60V <br/> Current: 55A <br/> Power: 1.5kW | Controller from same store as third hub motor. Comes with a LCD Display. |
 
 ## Sensors
+
+| Link          | Specification          | Desciption            |
+| ------------- | ------------- | ------------- |
+| [![footpad sensor](https://user-images.githubusercontent.com/91801048/135916866-91357cc8-69e2-466f-8ea0-ba2aaa79a617.PNG)](https://fungineers.tech/products/stompies-footpad-sensors-for-your-funwheel) |  | simple sensor that detects if a foot is placed on the board. |
+| [![mpu](https://user-images.githubusercontent.com/91801048/135917697-c8b09b1f-939b-4664-82d2-7043479f2135.PNG)](https://www.reichelt.com/ch/de/entwicklerboards-beschl-lage-kompass-9-achsen-mpu-9250--debo-sens-9axis-p253988.html?PROVID=2808&gclid=CjwKCAjwzOqKBhAWEiwArQGwaJXWV_XEsYbAGuZxh5_eMYnaj-wX1Iifdcut6Yvl_HxIIMBcWN-N4hoCLmMQAvD_BwE) |  | Gyro + Accelerometer + Compass, same as in the expensive controller |
+
+## Batteries
+
+# Prices
+
+The biggest cost factors are the hub motor, the driver and the batteries.
+
+The batteries approximately cost 0.80 CHF per Watthour. If we want to achieve the same capacity as the DIY-Onewheel it would cost us roughly **175.00 CHF**.
+
+## Aliexpress Option 1: Hub Motor 1, Controller 2
+### For Three Boards
+| Position          | Price          | Shipping            | Total            |
+| ------------- | ------------- | ------------- | ------------- |
+| Hub Motor         |  316.30 CHF         | 238.40 CHF         | 554.70 CHF   |
+| Controller         |  156.70 CHF       | 0.00 CHF            | 156.70 CHF   |
+| **Total Cost**        |        |             |  **711.30 CHF**  |
+| **Total Cost for one board**        |        |             |  **237.10 CHF**  |
+
+## Aliexpress Option 2: Hub Motor 2, Controller 2
+### For Three Boards
+| Position          | Price          | Shipping            | Total            |
+| ------------- | ------------- | ------------- | ------------- |
+| Hub Motor         |  245.40 CHF         | 259.70 CHF         | 505.20 CHF   |
+| Controller         |  156.70 CHF       | 0.00 CHF            | 156.70 CHF   |
+| **Total Cost**        |        |             |  **661.90 CHF**  |
+| **Total Cost for one board**        |        |             |  **220.60 CHF**  |
+
+## Aliexpress Option 3: Hub Motor 3, Controller 3
+### For Three Boards
+| Position          | Price          | Shipping            | Total            |
+| ------------- | ------------- | ------------- | ------------- |
+| Hub Motor         |  401.40 CHF         | 477.50 CHF         | 878.85 CHF   |
+| Controller         |  245.10 CHF       | 56.90 CHF            | 302.00 CHF   |
+| **Total Cost**        |        |             |  **1180.85 CHF**  |
+| **Total Cost for one board**        |        |             |  **393.60 CHF**  |
+
+## Luxus Controller Option: Hub Motor 1, Controller 1
+### For Three Boards
+| Position          | Price          | Shipping            | Total            |
+| ------------- | ------------- | ------------- | ------------- |
+| Hub Motor         |  316.30 CHF         | 238.40 CHF         | 554.70 CHF   |
+| Controller         |  859.00 CHF       | ??? CHF            | 859.00 CHF   |
+| **Total Cost**        |        |             |  **1413.70 CHF**  |
+| **Total Cost for one board**        |        |             |  **471.20 CHF**  |
 
