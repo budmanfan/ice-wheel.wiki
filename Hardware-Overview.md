@@ -58,6 +58,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
 | [![controller](https://user-images.githubusercontent.com/91801048/135906573-e9d01d2e-6dbf-4434-b140-4a240a6c0d20.PNG)](https://trampaboards.com/1-x-vesc-6-mkv--p-27529.html) | Voltage: 11.1-60V <br/> Current: 80A | Expensive All-in-One Controller. Has integrated accelerometer and gyro, regenerative braking, traction control, throttle curve, low/high input voltage protection, high motor current protection and many many more. All configurable with [VESC-Tool](https://vesc-project.com/vesc_tool). |
+| [![controller3](https://user-images.githubusercontent.com/91801048/136013589-4878920f-1d78-427e-aa7f-439696735b42.PNG)](https://www.aliexpress.com/item/1005001848259932.html?spm=a2g0o.store_pc_groupList.8148356.16.2be750f8C0UYW2) | Voltage: 14-75V <br/> Current: 50A | Not so expensive VESC6 Controller. Has NOT an integrated accelerometer and gyro, but external sensor can be connected. Has all other features as the expensive controller. All configurable with [VESC-Tool](https://vesc-project.com/vesc_tool). |
 | [![controller1](https://user-images.githubusercontent.com/91801048/135915595-afa5629b-936c-47ee-bfb7-fb39ccf6fbbb.PNG)](https://www.aliexpress.com/item/33027954700.html?spm=a2g0o.store_pc_groupList.8148356.11.37bb30fb0EvBU2) | Voltage: 48V <br/> Current: 38A <br/> Power: 1kW | Controller from same store as first hub motor. Comes with a LCD Display. |
 | [![controller2](https://user-images.githubusercontent.com/91801048/135915597-1609eaf6-74df-4b52-bafc-0fb6f6d8c270.PNG)](https://www.aliexpress.com/item/32775473330.html?spm=a2g0o.store_pc_groupList.8148356.34.262423d8hOMJ1E) | Voltage: 48-60V <br/> Current: 55A <br/> Power: 1.5kW | Controller from same store as third hub motor. Comes with a LCD Display. |
 
@@ -69,6 +70,13 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | [![mpu](https://user-images.githubusercontent.com/91801048/135917697-c8b09b1f-939b-4664-82d2-7043479f2135.PNG)](https://www.reichelt.com/ch/de/entwicklerboards-beschl-lage-kompass-9-achsen-mpu-9250--debo-sens-9axis-p253988.html?PROVID=2808&gclid=CjwKCAjwzOqKBhAWEiwArQGwaJXWV_XEsYbAGuZxh5_eMYnaj-wX1Iifdcut6Yvl_HxIIMBcWN-N4hoCLmMQAvD_BwE) |  | Gyro + Accelerometer + Compass, same as in the expensive controller |
 
 ## Batteries
+| Link          | Specification          | Desciption            |
+| ------------- | ------------- | ------------- |
+
+## Others
+| Link          | Specification          | Desciption            |
+| ------------- | ------------- | ------------- |
+| [![antispark switch](https://user-images.githubusercontent.com/91801048/136014401-d147c54f-95f4-402a-99c2-48dda50a8eb6.PNG)](https://www.aliexpress.com/item/4000986499265.html?src=google&aff_fcid=29295bf8c63845e69387ee40e10890e8-1633432552234-07290-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=29295bf8c63845e69387ee40e10890e8-1633432552234-07290-UneMJZVf&terminal_id=47e38e5139cb418dbdfc19a27a853e2b) | Current: 280A | Push-Button that can switch off the batteries from the controller. Safe way to shut off the ice-wheel. |
 
 # Prices
 
