@@ -68,6 +68,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
 | [![footpad sensor](https://user-images.githubusercontent.com/91801048/135916866-91357cc8-69e2-466f-8ea0-ba2aaa79a617.PNG)](https://fungineers.tech/products/stompies-footpad-sensors-for-your-funwheel) |  | simple sensor that detects if a foot is placed on the board. |
+| [![velostat](https://user-images.githubusercontent.com/91801048/136207853-be594579-881f-49ed-8b5f-4a4085882863.PNG)](https://www.adafruit.com/product/1361) |  | DIY-footpad-sensor-idea: Make our own sensor with velostat, a pressure-sensitive conductive sheet and copper tape. |
 | [![mpu](https://user-images.githubusercontent.com/91801048/135917697-c8b09b1f-939b-4664-82d2-7043479f2135.PNG)](https://www.reichelt.com/ch/de/entwicklerboards-beschl-lage-kompass-9-achsen-mpu-9250--debo-sens-9axis-p253988.html?PROVID=2808&gclid=CjwKCAjwzOqKBhAWEiwArQGwaJXWV_XEsYbAGuZxh5_eMYnaj-wX1Iifdcut6Yvl_HxIIMBcWN-N4hoCLmMQAvD_BwE) |  | Gyro + Accelerometer + Compass, same as in the expensive controller |
 
 ## Batteries
