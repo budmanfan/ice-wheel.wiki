@@ -125,4 +125,4 @@ The batteries approximately cost 0.80 CHF per Watthour. If we want to achieve th
 ## Microcontroller
 | Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
-
+| [![microcontroller1](https://micropython.org/static/home/img/pybv11-persp.jpg)](https://micropython.org/) | Micropython<br/>3-axis accelerometer <br/> 3x ADC <br/> Onboard LDO -> 3.3V/250mA  | Can |
