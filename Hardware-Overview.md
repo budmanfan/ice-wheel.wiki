@@ -122,3 +122,7 @@ The batteries approximately cost 0.80 CHF per Watthour. If we want to achieve th
 | **Total Cost**        |        |             |  **1413.70 CHF**  |
 | **Total Cost for one board**        |        |             |  **471.20 CHF**  |
 
+## Microcontroller
+| Link          | Specification          | Desciption            |
+| ------------- | ------------- | ------------- |
+
