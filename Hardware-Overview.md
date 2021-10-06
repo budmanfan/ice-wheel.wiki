@@ -123,6 +123,7 @@ The batteries approximately cost 0.80 CHF per Watthour. If we want to achieve th
 | **Total Cost for one board**        |        |             |  **471.20 CHF**  |
 
 ## Microcontroller
-| Link          | Specification          | Desciption            |
-| ------------- | ------------- | ------------- |
-| [![microcontroller1](https://micropython.org/static/home/img/pybv11-persp.jpg)](https://micropython.org/) | Micropython<br/>3-axis accelerometer <br/> 3x ADC <br/> Onboard LDO -> 3.3V/250mA  | Can |
+| Link          | Specification          | Desciption            | Price |
+| ------------- | ------------- | ------------- | ------------- |
+| [![microcontroller1](https://micropython.org/static/home/img/pybv11-persp.jpg)](https://micropython.org/) | Micropython<br/>3-axis accelerometer <br/> 3x ADC <br/> Onboard LDO -> 3.3V/250mA  | Pretty damn good | ~50-60CHF
+| [![microcontroller1](https://s3.amazonaws.com/assets.knackhq.com/assets/54e658034b4f44e42fb18201/5eb7bfb0ff4a7600150b2120/original/nucleowb55.jpg)](https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html) | TODO  | TODO | TODO
