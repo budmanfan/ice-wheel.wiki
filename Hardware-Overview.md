@@ -74,6 +74,18 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 ## Batteries
 | Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
+| [Sony / Murata US18650VTC5A](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-us18650vtc5a-flat-top.html) | Li-ion<br> 3.6V, 2.6Ah (9.3Wh) <br> Flat top<br>Discharge current 35A<br> 6.25 Euro (0.7 Euro/Wh) | 14 in series for ~140Wh and 50.4V |
+| [Sony / Murata Konion US18650VTC6](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-murata-us18650-vtc6.html) | Li-ion<br> 3.6V, 3Ah (10.8Wh) <br> Flat top<br>Discharge current 30A<br> 8.45 Euro (0.8 Euro/Wh) | 14 in series for ~151Wh and 50.4V |
+| [Sony / Murata Konion US18650VTC5](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-us18650vtc5-flat-top.html) | Li-ion<br> 3.6V, 2.6Ah (9.3Wh) <br> Flat top<br>Discharge current 30A<br> 7.95 Euro (0.86 Euro/Wh) | 14 in series for ~140Wh and 50.4V |
+
+## Battery Management System
+> Specs: 50.4V, 30A<br>
+> [Tutorial](https://www.youtube.com/watch?v=NGp7cGBYOLc)
+
+| Link          | Specification          | Desciption            |
+| ------------- | ------------- | ------------- |
+| [Aliexpress 14S BMS, Li-ion](https://de.aliexpress.com/item/32800609729.html) | Li-ion BMS 14S<br> 50.4V (14x3.6V)<br> max. charge/discharge current 30A<br> 45.- CHF | |
+| [Aliexpress 14S BMS, Li-ion, Bluetooth, UART](https://de.aliexpress.com/item/4001133816887.html?spm=a2g0o.productlist.0.0.62421fa9Yvv9bK&algo_pvid=1b7b39c1-ae84-468f-a4dc-75f78eee980a&algo_exp_id=1b7b39c1-ae84-468f-a4dc-75f78eee980a-0&pdp_ext_f=%7B%22sku_id%22%3A%2210000014744723412%22%7D) | Li-ion BMS 14S<br> 50.4V (14x3.6V)<br> max. charge/discharge current 30A<br> 36.- CHF <br> Bluetooth <br> UART | |
 
 ## Others
 | Link          | Specification          | Desciption            |
