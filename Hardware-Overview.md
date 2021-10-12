@@ -36,6 +36,8 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 
 [https://forum.esk8.news/t/new-diy-onewheel-kit/43359/40](https://forum.esk8.news/t/new-diy-onewheel-kit/43359/40)
 
+[https://transistor-man.com/PhotoSet/flying_nimbus/flying_nimbus_cover.jpg](https://transistor-man.com/flying_nimbus.html)
+
 [![Floatwheel video](https://img.youtube.com/vi/kYdCT2ZLhbU/0.jpg)](https://www.youtube.com/watch?v=kYdCT2ZLhbU)
 
 | Part name     | Desciption    | Link          |
