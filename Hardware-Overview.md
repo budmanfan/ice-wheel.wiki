@@ -80,7 +80,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 
 ## Battery Management System
 > Specs: 50.4V, 30A<br>
-> [Tutorial](https://www.youtube.com/watch?v=NGp7cGBYOLc)
+> [Tutorial](https://www.youtube.com/watch?v=NGp7cGBYOLc) <br>
 > [Better Tutorial](https://www.youtube.com/watch?v=adY-S8AH_Jc)
 
 
