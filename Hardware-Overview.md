@@ -92,57 +92,18 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
 | [<img src="https://user-images.githubusercontent.com/91801048/137137409-2bfccc3d-38bf-4b5e-adc5-b40a2a870015.PNG" width=300>](https://de.aliexpress.com/item/32800609729.html) | Li-ion BMS 14S<br> 50.4V (14x3.6V)<br> max. charge/discharge current 30A<br> 45.- CHF | |
-| [Aliexpress 14S BMS, Li-ion, Bluetooth, UART](https://de.aliexpress.com/item/4001133816887.html?spm=a2g0o.productlist.0.0.62421fa9Yvv9bK&algo_pvid=1b7b39c1-ae84-468f-a4dc-75f78eee980a&algo_exp_id=1b7b39c1-ae84-468f-a4dc-75f78eee980a-0&pdp_ext_f=%7B%22sku_id%22%3A%2210000014744723412%22%7D) | Li-ion BMS 14S<br> 50.4V (14x3.6V)<br> max. charge/discharge current 30A<br> 36.- CHF <br> Bluetooth <br> UART | |
+| [<img src="https://user-images.githubusercontent.com/91801048/137137415-bf4d4205-c5bb-4468-bd1a-5c387ac518e1.PNG" width=300>](https://de.aliexpress.com/item/4001133816887.html?spm=a2g0o.productlist.0.0.62421fa9Yvv9bK&algo_pvid=1b7b39c1-ae84-468f-a4dc-75f78eee980a&algo_exp_id=1b7b39c1-ae84-468f-a4dc-75f78eee980a-0&pdp_ext_f=%7B%22sku_id%22%3A%2210000014744723412%22%7D) | Li-ion BMS 14S<br> 50.4V (14x3.6V)<br> max. charge/discharge current 30A<br> 36.- CHF <br> Bluetooth <br> UART | |
+| [<img src="https://user-images.githubusercontent.com/91801048/137137398-2ea50194-4c9e-473d-84e4-0feda8bcf63a.PNG" width=300>](https://www.aliexpress.com/item/1005002259748444.html?spm=a2g0o.productlist.0.0.1be471d0rZIcOk&algo_pvid=b9679561-b1ca-4083-b1dc-74fb8204e379&aem_p4p_detail=202110130018262728537667537620011694009&algo_exp_id=b9679561-b1ca-4083-b1dc-74fb8204e379-4&pdp_ext_f=%7B%22sku_id%22%3A%2212000020133680775%22%7D) | Li-ion smart BMS 14S<br> 50.4V (14x3.6V)<br> max. charge/discharge current 40A<br> 57.- CHF <br> Bluetooth <br> UART <br> Temperature Sensor| |
+| [<https://user-images.githubusercontent.com/91801048/137137404-d512c44c-46e4-4a83-9fca-49ac880c0507.PNG" width=300>](https://www.aliexpress.com/item/32879451402.html?spm=a2g0o.productlist.0.0.1be471d0rZIcOk&algo_pvid=b9679561-b1ca-4083-b1dc-74fb8204e379&algo_exp_id=b9679561-b1ca-4083-b1dc-74fb8204e379-1&pdp_ext_f=%7B%22sku_id%22%3A%2265639204711%22%7D) | Li-ion smart BMS 14S<br> 50.4V (14x3.6V)<br> max. charge/discharge current 40A<br> 37.- CHF <br> Bluetooth <br> UART | |
 
 ## Others
 | Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
-| [![antispark switch](https://user-images.githubusercontent.com/91801048/136014401-d147c54f-95f4-402a-99c2-48dda50a8eb6.PNG)](https://www.aliexpress.com/item/4000986499265.html?src=google&aff_fcid=29295bf8c63845e69387ee40e10890e8-1633432552234-07290-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=29295bf8c63845e69387ee40e10890e8-1633432552234-07290-UneMJZVf&terminal_id=47e38e5139cb418dbdfc19a27a853e2b) | Current: 280A | Push-Button that can switch off the batteries from the controller. Safe way to shut off the ice-wheel. |
+| [<img src="https://user-images.githubusercontent.com/91801048/136014401-d147c54f-95f4-402a-99c2-48dda50a8eb6.PNG" width=300>](https://www.aliexpress.com/item/4000986499265.html?src=google&aff_fcid=29295bf8c63845e69387ee40e10890e8-1633432552234-07290-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=29295bf8c63845e69387ee40e10890e8-1633432552234-07290-UneMJZVf&terminal_id=47e38e5139cb418dbdfc19a27a853e2b) | Current: 280A | Push-Button that can switch off the batteries from the controller. Safe way to shut off the ice-wheel. |
 
-# Prices
-
-The biggest cost factors are the hub motor, the driver and the batteries.
-
-The batteries approximately cost 0.80 CHF per Watthour. If we want to achieve the same capacity as the DIY-Onewheel it would cost us roughly **175.00 CHF**.
-
-## Aliexpress Option 1: Hub Motor 1, Controller 2
-### For Three Boards
-| Position          | Price          | Shipping            | Total            |
-| ------------- | ------------- | ------------- | ------------- |
-| Hub Motor         |  316.30 CHF         | 238.40 CHF         | 554.70 CHF   |
-| Controller         |  156.70 CHF       | 0.00 CHF            | 156.70 CHF   |
-| **Total Cost**        |        |             |  **711.30 CHF**  |
-| **Total Cost for one board**        |        |             |  **237.10 CHF**  |
-
-## Aliexpress Option 2: Hub Motor 2, Controller 2
-### For Three Boards
-| Position          | Price          | Shipping            | Total            |
-| ------------- | ------------- | ------------- | ------------- |
-| Hub Motor         |  245.40 CHF         | 259.70 CHF         | 505.20 CHF   |
-| Controller         |  156.70 CHF       | 0.00 CHF            | 156.70 CHF   |
-| **Total Cost**        |        |             |  **661.90 CHF**  |
-| **Total Cost for one board**        |        |             |  **220.60 CHF**  |
-
-## Aliexpress Option 3: Hub Motor 3, Controller 3
-### For Three Boards
-| Position          | Price          | Shipping            | Total            |
-| ------------- | ------------- | ------------- | ------------- |
-| Hub Motor         |  401.40 CHF         | 477.50 CHF         | 878.85 CHF   |
-| Controller         |  245.10 CHF       | 56.90 CHF            | 302.00 CHF   |
-| **Total Cost**        |        |             |  **1180.85 CHF**  |
-| **Total Cost for one board**        |        |             |  **393.60 CHF**  |
-
-## Luxus Controller Option: Hub Motor 1, Controller 1
-### For Three Boards
-| Position          | Price          | Shipping            | Total            |
-| ------------- | ------------- | ------------- | ------------- |
-| Hub Motor         |  316.30 CHF         | 238.40 CHF         | 554.70 CHF   |
-| Controller         |  859.00 CHF       | ??? CHF            | 859.00 CHF   |
-| **Total Cost**        |        |             |  **1413.70 CHF**  |
-| **Total Cost for one board**        |        |             |  **471.20 CHF**  |
 
 ## Microcontroller
 | Link          | Specification          | Desciption            | Price |
 | ------------- | ------------- | ------------- | ------------- |
-| [![microcontroller1](https://micropython.org/static/home/img/pybv11-persp.jpg)](https://micropython.org/) | Micropython<br/>3-axis accelerometer <br/> 3x ADC <br/> Onboard LDO -> 3.3V/250mA  | Pretty damn good | ~50-60CHF
-| [![microcontroller1](https://s3.amazonaws.com/assets.knackhq.com/assets/54e658034b4f44e42fb18201/5eb7bfb0ff4a7600150b2120/original/nucleowb55.jpg)](https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html) | TODO  | TODO | TODO
+| [<img src="https://micropython.org/static/home/img/pybv11-persp.jpg" width=300>](https://micropython.org/) | Micropython<br/>3-axis accelerometer <br/> 3x ADC <br/> Onboard LDO -> 3.3V/250mA  | Pretty damn good | ~50-60CHF
+| [<img src="https://s3.amazonaws.com/assets.knackhq.com/assets/54e658034b4f44e42fb18201/5eb7bfb0ff4a7600150b2120/original/nucleowb55.jpg" width=300>](https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html) | TODO  | TODO | TODO
