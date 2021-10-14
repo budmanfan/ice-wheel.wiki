@@ -78,6 +78,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 
 ## Batteries
 ### 18650
+**h = 65mm, d = 18mm**
 | Link          | Specification          | Desciption            | Cost |
 | ------------- | ------------- | ------------- | ----------- |
 | [Sony / Murata US18650VTC5A](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-us18650vtc5a-flat-top.html) | Li-ion<br> 3.6V, 2.6Ah (9.4Wh) <br> Flat top<br>Discharge current 35A<br> 6.25 Euro (0.7 Euro/Wh) | 14 in series for ~131Wh and 50.4V | - 14S2P <br>- 50.4V, 70A <br>- 5.2Ah, 262Wh <br> - **182.90 CHF** | 
@@ -85,6 +86,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | [Sony / Murata Konion US18650VTC5](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-us18650vtc5-flat-top.html) | Li-ion<br> 3.6V, 2.6Ah (9.4Wh) <br> Flat top<br>Discharge current 30A<br> 7.95 Euro (0.86 Euro/Wh) | 14 in series for ~131Wh and 50.4V | - 14S2P <br>- 50.4V, 60A <br>- 5.2Ah, 262Wh <br> - **208.03 CHF** |
 
 ### 21700
+**h = 70mm, d = 21mm**
 | Link          | Specification          | Desciption            | Cost |
 | ------------- | ------------- | ------------- | ------------- |
 | [Molicel P42A](https://www.fogstar-wholesale.co.uk/product/molicel-p42a/) | Li-ion<br> 3.6V, 4.2Ah (15.1Wh) <br> Flat top<br>Discharge current 30A<br> 4.80 CHF (0.4 CHF/Wh) | 14 in series for ~210Wh and 50.4V | - 14S2P <br>- 50.4V, 60A <br>- 8.4Ah, 420Wh <br> - **131.09 CHF** |
