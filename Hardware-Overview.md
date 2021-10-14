@@ -64,7 +64,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | ----------------------- | ------------- | ---------- |
 | [<img src="https://user-images.githubusercontent.com/91801048/135906573-e9d01d2e-6dbf-4434-b140-4a240a6c0d20.PNG" width=100>](https://trampaboards.com/1-x-vesc-6-mkv--p-27529.html) | Voltage: 11.1-60V <br/> Current: 80A | Expensive All-in-One Controller. Has integrated accelerometer and gyro, regenerative braking, traction control, throttle curve, low/high input voltage protection, high motor current protection and many many more. All configurable with [VESC-Tool](https://vesc-project.com/vesc_tool). |
 | [<img src="https://user-images.githubusercontent.com/91801048/136013589-4878920f-1d78-427e-aa7f-439696735b42.PNG" width=100>](https://www.aliexpress.com/item/1005001848259932.html?spm=a2g0o.store_pc_groupList.8148356.16.2be750f8C0UYW2) | Voltage: 14-75V <br/> Current: 50A | Not so expensive VESC6 Controller. Has NOT an integrated accelerometer and gyro, but [external sensor can be connected](https://www.youtube.com/watch?v=Mn5F-1n3ZoI). Has all other features as the expensive controller. All configurable with [VESC-Tool](https://vesc-project.com/vesc_tool). |
-| [<img src="https://user-images.githubusercontent.com/91801048/137145818-74536d22-7f7a-469c-a888-81c9ea76ad1f.PNG" width=500>](https://www.aliexpress.com/item/32980307055.html?spm=a2g0s.9042311.0.0.79cd4c4dVoz9jw) | **Voltage: 48V <br/> Current: 38A <br/> Power: 1kW** | **Controller from same store as first hub motor. Comes with a LCD Display.** |
+| [<img src="https://user-images.githubusercontent.com/91801048/137145818-74536d22-7f7a-469c-a888-81c9ea76ad1f.PNG" width=800>](https://www.aliexpress.com/item/32980307055.html?spm=a2g0s.9042311.0.0.79cd4c4dVoz9jw) | **Voltage: 48V <br/> Current: 38A <br/> Power: 1kW** | **Controller from same store as first hub motor. Comes with a LCD Display.** |
 | [<img src="https://user-images.githubusercontent.com/91801048/135915597-1609eaf6-74df-4b52-bafc-0fb6f6d8c270.PNG" width=100>](https://www.aliexpress.com/item/32775473330.html?spm=a2g0o.store_pc_groupList.8148356.34.262423d8hOMJ1E) | Voltage: 48-60V <br/> Current: 55A <br/> Power: 1.5kW | Controller from same store as third hub motor. Comes with a LCD Display. |
 
 
@@ -78,18 +78,18 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 
 ## Batteries
 ### 18650
-| Link          | Specification          | Desciption            |
-| ------------- | ------------- | ------------- |
-| [Sony / Murata US18650VTC5A](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-us18650vtc5a-flat-top.html) | Li-ion<br> 3.6V, 2.6Ah (9.3Wh) <br> Flat top<br>Discharge current 35A<br> 6.25 Euro (0.7 Euro/Wh) | 14 in series for ~140Wh and 50.4V |
-| [Sony / Murata Konion US18650VTC6](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-murata-us18650-vtc6.html) | Li-ion<br> 3.6V, 3Ah (10.8Wh) <br> Flat top<br>Discharge current 30A<br> 8.45 Euro (0.8 Euro/Wh) | 14 in series for ~151Wh and 50.4V |
-| [Sony / Murata Konion US18650VTC5](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-us18650vtc5-flat-top.html) | Li-ion<br> 3.6V, 2.6Ah (9.3Wh) <br> Flat top<br>Discharge current 30A<br> 7.95 Euro (0.86 Euro/Wh) | 14 in series for ~140Wh and 50.4V |
+| Link          | Specification          | Desciption            | Cost |
+| ------------- | ------------- | ------------- | ----------- |
+| [Sony / Murata US18650VTC5A](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-us18650vtc5a-flat-top.html) | Li-ion<br> 3.6V, 2.6Ah (9.4Wh) <br> Flat top<br>Discharge current 35A<br> 6.25 Euro (0.7 Euro/Wh) | 14 in series for ~131Wh and 50.4V | - 14S2P <br>- 50.4V, 70A <br>- 5.2Ah, 262Wh <br> - **182.90 CHF** | 
+| [Sony / Murata Konion US18650VTC6](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-murata-us18650-vtc6.html) | Li-ion<br> 3.6V, 3Ah (10.8Wh) <br> Flat top<br>Discharge current 30A<br> 8.45 Euro (0.8 Euro/Wh) | 14 in series for ~151Wh and 50.4V | - 14S2P <br>- 50.4V, 60A <br>- 6.0Ah, 302Wh <br> - **249.94 CHF** |
+| [Sony / Murata Konion US18650VTC5](https://www.nkon.nl/de/rechargeable/li-ion/18650-size/sony-us18650vtc5-flat-top.html) | Li-ion<br> 3.6V, 2.6Ah (9.4Wh) <br> Flat top<br>Discharge current 30A<br> 7.95 Euro (0.86 Euro/Wh) | 14 in series for ~131Wh and 50.4V | - 14S2P <br>- 50.4V, 60A <br>- 5.2Ah, 262Wh <br> - **208.03 CHF** |
 
 ### 21700
-| Link          | Specification          | Desciption            |
-| ------------- | ------------- | ------------- |
-| [Molicel P42A](https://www.fogstar-wholesale.co.uk/product/molicel-p42a/) | Li-ion<br> 3.6V, 4.2Ah (15.1Wh) <br> Flat top<br>Discharge current 30A<br> 4.80 CHF (0.4 CHF/Wh) | 14 in series for ~210Wh and 50.4V |
-| [Samsung INR21700-40T - Renoviert](https://www.nkon.nl/de/rechargeable/li-ion/21700-20700-size/samsung-inr21700-40t-4000mah-30a-reclaimed.html) | Li-ion<br> 3.6V, 4.0Ah (14.4Wh) <br> Flat top<br>Discharge current 35A<br> 4.55 Euro (0.32 Euro/Wh) | 14 in series for ~202Wh and 50.4V |
-| [Samsung INR21700-40T - CLEAR WRAP - Reclaimed](https://www.nkon.nl/de/rechargeable/li-ion/21700-20700-size/samsung-inr21700-40t-4000mah-35a-clear-wrap-reclaimed.html) | Li-ion<br> 3.6V, 4.0Ah (14.4Wh) <br> Flat top<br>Discharge current 35A<br> 3.99 Euro (0.28 Euro/Wh) | 14 in series for ~202Wh and 50.4V |
+| Link          | Specification          | Desciption            | Cost |
+| ------------- | ------------- | ------------- | ------------- |
+| [Molicel P42A](https://www.fogstar-wholesale.co.uk/product/molicel-p42a/) | Li-ion<br> 3.6V, 4.2Ah (15.1Wh) <br> Flat top<br>Discharge current 30A<br> 4.80 CHF (0.4 CHF/Wh) | 14 in series for ~210Wh and 50.4V | - 14S2P <br>- 50.4V, 60A <br>- 8.4Ah, 420Wh <br> - **131.09 CHF** |
+| [Samsung INR21700-40T - Renoviert](https://www.nkon.nl/de/rechargeable/li-ion/21700-20700-size/samsung-inr21700-40t-4000mah-30a-reclaimed.html) | Li-ion<br> 3.6V, 4.0Ah (14.4Wh) <br> Flat top<br>Discharge current 35A<br> 4.55 Euro (0.32 Euro/Wh) | 14 in series for ~202Wh and 50.4V | - 14S2P <br>- 50.4V, 70A <br>- 8.0Ah, 402Wh <br> - **124.22 CHF** |
+| [Samsung INR21700-40T - CLEAR WRAP - Reclaimed](https://www.nkon.nl/de/rechargeable/li-ion/21700-20700-size/samsung-inr21700-40t-4000mah-35a-clear-wrap-reclaimed.html) | Li-ion<br> 3.6V, 4.0Ah (14.4Wh) <br> Flat top<br>Discharge current 35A<br> 3.99 Euro (0.28 Euro/Wh) | 14 in series for ~202Wh and 50.4V | - 14S2P <br>- 50.4V, 70A <br>- 8.0Ah, 402Wh <br> - **100.27 CHF** |
 
 ## Battery Management System
 > Specs: 50.4V, 30A<br>
