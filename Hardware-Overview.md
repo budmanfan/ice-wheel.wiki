@@ -89,7 +89,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | ------------- | ------------- | ------------- | ------------- |
 | [Molicel P42A](https://www.fogstar-wholesale.co.uk/product/molicel-p42a/) | Li-ion<br> 3.6V, 4.2Ah (15.1Wh) <br> Flat top<br>Discharge current 30A<br> 4.80 CHF (0.4 CHF/Wh) | 14 in series for ~210Wh and 50.4V | - 14S2P <br>- 50.4V, 60A <br>- 8.4Ah, 420Wh <br> - **131.09 CHF** |
 | [Samsung INR21700-40T - Renoviert](https://www.nkon.nl/de/rechargeable/li-ion/21700-20700-size/samsung-inr21700-40t-4000mah-30a-reclaimed.html) | Li-ion<br> 3.6V, 4.0Ah (14.4Wh) <br> Flat top<br>Discharge current 35A<br> 4.55 Euro (0.32 Euro/Wh) | 14 in series for ~202Wh and 50.4V | - 14S2P <br>- 50.4V, 70A <br>- 8.0Ah, 402Wh <br> - **124.22 CHF** |
-| [Samsung INR21700-40T - CLEAR WRAP - Reclaimed](https://www.nkon.nl/de/rechargeable/li-ion/21700-20700-size/samsung-inr21700-40t-4000mah-35a-clear-wrap-reclaimed.html) | Li-ion<br> 3.6V, 4.0Ah (14.4Wh) <br> Flat top<br>Discharge current 35A<br> 3.99 Euro (0.28 Euro/Wh) | 14 in series for ~202Wh and 50.4V | - 14S2P <br>- 50.4V, 70A <br>- 8.0Ah, 402Wh <br> - **100.27 CHF** |
+| [Samsung INR21700-40T <br>- CLEAR WRAP - Reclaimed](https://www.nkon.nl/de/rechargeable/li-ion/21700-20700-size/samsung-inr21700-40t-4000mah-35a-clear-wrap-reclaimed.html) | Li-ion<br> 3.6V, 4.0Ah (14.4Wh) <br> Flat top<br>Discharge current 35A<br> 3.99 Euro (0.28 Euro/Wh) | 14 in series for ~202Wh and 50.4V | - 14S2P <br>- 50.4V, 70A <br>- 8.0Ah, 402Wh <br> - **100.27 CHF** |
 
 ## Battery Management System
 > Specs: 50.4V, 30A<br>
