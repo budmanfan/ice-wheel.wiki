@@ -113,7 +113,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 
 
 ## Microcontroller
-| Link          | Specification          | Desciption            | Price |
+| Link          | Language          | Input U/I            | IMU | BT | IMU | IMU |
 | ------------- | ------------- | ------------- | ------------- |
 | [<img src="https://micropython.org/static/home/img/pybv11-persp.jpg" width=300>](https://micropython.org/) | Micropython<br/>3-axis accelerometer <br/> 3x ADC <br/> Onboard LDO -> 3.3V/250mA  | Pretty damn good | ~50-60CHF
 | [<img src="https://s3.amazonaws.com/assets.knackhq.com/assets/54e658034b4f44e42fb18201/5eb7bfb0ff4a7600150b2120/original/nucleowb55.jpg" width=300>](https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html) | TODO  | TODO | TODO
