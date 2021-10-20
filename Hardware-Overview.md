@@ -113,7 +113,7 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 
 
 ## Microcontroller
-| Link          | Language          | Input U/I | GPIO | PWM | ADC/DAC | BT | IMU | Comment | Prize |
+| Link          | Language          | Input<br>U/I | GPIO | PWM | ADC<br>DAC | BT | IMU | Comment | Prize |
 | ------------- | ------------- | ------------- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | [<img src="https://micropython.org/static/home/img/pybv11-persp.jpg" width=300>](https://micropython.org/) | Micropython<br/>3-axis accelerometer <br/> 3x ADC <br/> Onboard LDO -> 3.3V/250mA  | MicroPython |  3.6-16V, 500mA | 29 | 6 | 3/2 12-bit | YES | NO | Pretty damn good | 43 CHF |
 | [<img src="https://s3.amazonaws.com/assets.knackhq.com/assets/54e658034b4f44e42fb18201/5eb7bfb0ff4a7600150b2120/original/nucleowb55.jpg" width=300>](https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html) | MicroPython |  3.6-16V, 500mA | 29 | 6 | 3/2 12-bit | YES | NO | Pretty damn good | 43 CHF |
