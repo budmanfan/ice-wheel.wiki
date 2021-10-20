@@ -117,3 +117,8 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | ------------- | ------------- | ------------- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | [<img src="https://micropython.org/static/home/img/pybv11-persp.jpg" width=300>](https://micropython.org/) | Micropython<br/>3-axis accelerometer <br/> 3x ADC <br/> Onboard LDO -> 3.3V/250mA  | MicroPython |  3.6-16V, 500mA | 29 | 6 | 3/2 12-bit | YES | NO | Pretty damn good | 43 CHF |
 | [<img src="https://s3.amazonaws.com/assets.knackhq.com/assets/54e658034b4f44e42fb18201/5eb7bfb0ff4a7600150b2120/original/nucleowb55.jpg" width=300>](https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html) | MicroPython |  3.6-16V, 500mA | 29 | 6 | 3/2 12-bit | YES | NO | Pretty damn good | 43 CHF |
+
+## DC-DC Converter
+| Link          | Specification          | Desciption            |
+| ------------- | ------------- | ------------- |
+| [<img src="https://user-images.githubusercontent.com/91801048/138086192-ad6e8815-40ec-4528-be30-b2c3736e4210.PNG" width=300>](https://www.aliexpress.com/item/4001122210415.html?spm=a2g0o.productlist.0.0.4abc7902vzZLRt&algo_pvid=5d919929-abbb-40da-9be1-10d073b4176b&algo_exp_id=5d919929-abbb-40da-9be1-10d073b4176b-0&pdp_ext_f=%7B%22sku_id%22%3A%2210000014551839553%22%7D) | Input: 15-80V <br>Output: 12V 1-3A | Small and shock proof DC-DC Converter. |
