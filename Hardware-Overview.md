@@ -113,10 +113,13 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 
 
 ## Microcontroller
-| Link          | Language          | Input<br>U/I | GPIO | PWM | ADC<br>DAC | BT | IMU | Comment | Prize |
-| ------------- | ------------- | ------------- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| [<img src="https://micropython.org/static/home/img/pybv11-persp.jpg" width=300>](https://micropython.org/) | Micropython<br/>3-axis accelerometer <br/> 3x ADC <br/> Onboard LDO -> 3.3V/250mA  | MicroPython |  3.6-16V, 500mA | 29 | 6 | 3/2 12-bit | YES | NO | Pretty damn good | 43 CHF |
-| [<img src="https://s3.amazonaws.com/assets.knackhq.com/assets/54e658034b4f44e42fb18201/5eb7bfb0ff4a7600150b2120/original/nucleowb55.jpg" width=300>](https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html) | MicroPython |  3.6-16V, 500mA | 29 | 6 | 3/2 12-bit | YES | NO | Pretty damn good | 43 CHF |
+| Link          | Language          | Input<br>U/I | GPIO | PWM | ADC/<br>DAC | BT | SD-Card | IMU | Comment | Prize [CHF]|
+| ------------- | ------------- | ------------- | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| [pyboard](https://micropython.org/) | MicroPython |  3.6-16V, 500mA | 29 | 6 | 3/2 12-bit | YES | YES | 6-bit triple-axis accelerometer ([MMA7660](https://www.nxp.com/docs/en/data-sheet/MMA7660FC.pdf)) | Pretty damn good, IMU without Gyroscope | 43.00 |
+| [STM32WB](https://www.st.com/en/microcontrollers-microprocessors/stm32wb-series.html) | ? |  ? | ? | ? | ? | ? | ? | ? | ? | ? |
+| [Arduino MKR WiFi 1010](https://store.arduino.cc/collections/mkr-family/products/arduino-mkr-wifi-1010) + [IMU Shield](https://store.arduino.cc/products/arduino-mkr-imu-shield?selectedStore=eu) | Arduino | 5V, ?A | 8 | 13 | 7 (ADC 8/10/12 bit)<br>1 (DAC 10 bit) | YES | NO | 9-axis absolute orientation sensor from Bosch ([BNO055](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bno055-ds000.pdf)) | Probably the best IMU available | 52.15 |
+| [ARDUINO UNO WiFi REV2](https://store.arduino.cc/products/arduino-uno-wifi-rev2?selectedStore=eu) | Arduino | 7-12V, ?A | 14 | 5 | 6 (ADC ? bit) | YES | NO | 3D accelerometer and 3D gyroscope ([LSM6DS3](https://www.st.com/resource/en/datasheet/lsm6ds3.pdf)) | Normal Arduino Size | 41.50 |
+| [Nicla Sense ME](https://store.arduino.cc/products/nicla-sense-me) | Arduino | 5V, ?A | 10 | 12 | 2 (ADC ? bit) | YES | NO | self-learning AI smart sensor with  integrated accelerometer and gyroscope ([BHI260AP](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bhi260ap-ds000.pdf)) + Geomagnetic Sensor ([BMM150](https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmm150-ds001.pdf))| Tiny form factor + pressure and 4-in-1 gas sensor with AI | 62.90 |
 
 ## DC-DC Converter
 | Link          | Specification          | Desciption            |
