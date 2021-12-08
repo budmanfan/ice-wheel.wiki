@@ -112,8 +112,8 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 
 | Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
-| [<img src="https://user-images.githubusercontent.com/91801048/145187288-2cbea4e3-bafe-4234-ad7a-18bc483ac3f1.PNG" width=300>](https://www.aliexpress.com/item/33014343860.html?spm=a2g0o.store_pc_groupList.8148356.2.b0565b5fm8mgZ8) | 58.8V<br> 10A<br> XT60<br> 80.- CHF | Seems high quality. |
-| [<img src="https://user-images.githubusercontent.com/91801048/145187289-77d10bcf-d5cc-4e5f-aa05-8fff21a0a2ad.PNG" width=300>](https://www.aliexpress.com/item/1005001496889976.html?spm=a2g0o.productlist.0.0.516117fby903gS&algo_pvid=15352d95-fa46-47f8-949e-5a52701634f2&algo_exp_id=15352d95-fa46-47f8-949e-5a52701634f2-24&pdp_ext_f=%7B%22sku_id%22%3A%2212000021772436816%22%7D) | 58.8V<br> 20A<br> XT60<br> 100.- CHF | Highest charging current I could find. |
+| [<img src="https://user-images.githubusercontent.com/91801048/145187289-77d10bcf-d5cc-4e5f-aa05-8fff21a0a2ad.PNG" width=300>](https://www.aliexpress.com/item/33014343860.html?spm=a2g0o.store_pc_groupList.8148356.2.b0565b5fm8mgZ8) | 58.8V<br> 10A<br> XT60<br> 80.- CHF | Seems high quality. |
+| [<img src="https://user-images.githubusercontent.com/91801048/145187288-2cbea4e3-bafe-4234-ad7a-18bc483ac3f1.PNG" width=300>](https://www.aliexpress.com/item/1005001496889976.html?spm=a2g0o.productlist.0.0.516117fby903gS&algo_pvid=15352d95-fa46-47f8-949e-5a52701634f2&algo_exp_id=15352d95-fa46-47f8-949e-5a52701634f2-24&pdp_ext_f=%7B%22sku_id%22%3A%2212000021772436816%22%7D) | 58.8V<br> 20A<br> XT60<br> 100.- CHF | Highest charging current I could find. |
 
 
 ## Others
