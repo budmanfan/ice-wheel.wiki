@@ -106,6 +106,17 @@ DIYonewheel or later floatwheel was a community project dedicated to sell diy-on
 | [<img src="https://user-images.githubusercontent.com/91801048/137985370-35d13191-127d-42ce-880e-904955e26cb0.PNG" width=300>](https://www.aliexpress.com/item/1005002205134036.html?spm=a2g0s.9042311.0.0.53ae4c4d1hK442) | **Li-ion smart BMS 14S<br> 50.4V (14x3.6V)<br> max. charge/discharge current 40A<br> 57.- CHF <br> Bluetooth <br> UART <br> Temperature Sensor**| |
 | [<img src="https://user-images.githubusercontent.com/91801048/137137404-d512c44c-46e4-4a83-9fca-49ac880c0507.PNG" width=100>](https://www.aliexpress.com/item/32879451402.html?spm=a2g0o.productlist.0.0.1be471d0rZIcOk&algo_pvid=b9679561-b1ca-4083-b1dc-74fb8204e379&algo_exp_id=b9679561-b1ca-4083-b1dc-74fb8204e379-1&pdp_ext_f=%7B%22sku_id%22%3A%2265639204711%22%7D) | Li-ion smart BMS 14S<br> 50.4V (14x3.6V)<br> max. charge/discharge current 40A<br> 37.- CHF <br> Bluetooth <br> UART | |
 
+## Battery Charger
+> Desired Specs: 58.8V (14S Li-ion), max 30A<br>
+> Possible Connector: XT60
+
+
+| Link          | Specification          | Desciption            |
+| ------------- | ------------- | ------------- |
+| [<img src="https://user-images.githubusercontent.com/91801048/145187288-2cbea4e3-bafe-4234-ad7a-18bc483ac3f1.PNG" width=100>](https://www.aliexpress.com/item/33014343860.html?spm=a2g0o.store_pc_groupList.8148356.2.b0565b5fm8mgZ8) | 58.8V<br> 10A<br> XT60<br> 80.- CHF | Seems high quality. |
+| [<img src="https://user-images.githubusercontent.com/91801048/145187289-77d10bcf-d5cc-4e5f-aa05-8fff21a0a2ad.PNG" width=100>](https://www.aliexpress.com/item/1005001496889976.html?spm=a2g0o.productlist.0.0.516117fby903gS&algo_pvid=15352d95-fa46-47f8-949e-5a52701634f2&algo_exp_id=15352d95-fa46-47f8-949e-5a52701634f2-24&pdp_ext_f=%7B%22sku_id%22%3A%2212000021772436816%22%7D) | 58.8V<br> 20A<br> XT60<br> 100.- CHF | Highest charging current I could find. |
+
+
 ## Others
 | Link          | Specification          | Desciption            |
 | ------------- | ------------- | ------------- |
